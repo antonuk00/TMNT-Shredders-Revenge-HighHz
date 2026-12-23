@@ -1,0 +1,37 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+
+This project incorporates and/or distributes the following third-party open-source software.
+No proprietary game executables, libraries, or art assets from TMNT: Shredder's Revenge
+(TMNT.exe, ParisEngine.dll, FNA.dll, or game content) are included or redistributed; they
+are referenced only from the user's own local installation at build and runtime.
+
+================================================================================
+1. Harmony (Lib.Harmony 2.2.2 / 0Harmony.dll)
+   https://github.com/pardeike/Harmony
+================================================================================
+
+MIT License
+
+Copyright (c) 2017 Andreas Pardeike
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Note: The compiled 0Harmony.dll library (v2.2.2) internally bundles MIT-licensed
+components from MonoMod (https://github.com/MonoMod/MonoMod) and Mono.Cecil
+(https://github.com/jbevain/cecil).

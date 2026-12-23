@@ -1,0 +1,35 @@
+TMNT240 - High-Refresh-Rate (120Hz / 240Hz / 480Hz) Patch for TMNT: Shredder's Revenge
+======================================================================================
+Unofficial fan-made mod. Requires a legally owned Steam PC copy of the game.
+
+QUICK INSTALL:
+1. Copy BOTH files into your TMNT: Shredder's Revenge Steam folder (next to TMNT.exe):
+      - TMNT240.exe
+      - 0Harmony.dll
+   Default folder:
+      C:\Program Files (x86)\Steam\steamapps\common\TMNT\
+
+2. In Steam, right-click "TMNT: Shredder's Revenge" -> Properties -> General -> Launch Options
+   and paste:
+      "C:\Program Files (x86)\Steam\steamapps\common\TMNT\TMNT240.exe" %command%
+   (Update the path if your Steam library is on a different drive.)
+
+3. Launch the game through Steam.
+
+RECOMMENDED VIDEO SETTINGS (120Hz / 240Hz / 480Hz & OLED):
+- Display Mode:     Borderless Fullscreen (exact 8x integer scale at 4K, 4x at 1080p)
+- Display Filter:   Off
+- VSync:            On (locks cleanly to your active refresh rate: 120, 144, 240, or 480 Hz)
+                    OR VSync Off + NVIDIA/RTSS cap 3-5 FPS below refresh rate for G-Sync/VRR
+
+IN-GAME HOTKEY:
+- Press F9 anytime to toggle live between:
+    SMOOTH HIGH-HZ: ON  (green banner)
+    VANILLA 60HZ MOTION (orange banner)
+
+UNINSTALL:
+- Clear your Steam Launch Options (and optionally delete TMNT240.exe and 0Harmony.dll).
+- Original TMNT.exe and ParisEngine.dll are never modified.
+
+LICENSE:
+- See LICENSE and THIRD_PARTY_NOTICES.txt included in this archive.
